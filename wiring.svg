@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1044" viewBox="0 0 1120 1044" role="img" aria-labelledby="title description">
+  <title id="title">RoomLevel wiring</title>
+  <desc id="description">Arduino Nano wiring for three I²C modules, three pushbuttons, and an optional LiPo power supply.</desc>
+  <style>
+    text { font-family: system-ui, 'Segoe UI', sans-serif; fill: #14283e }
+    .title { font-size: 32px; font-weight: 750 }
+    .heading { font-size: 21px; font-weight: 700 }
+    .label { font-size: 16px; font-weight: 650 }
+    .note { font-size: 14px; fill: #42586f }
+    .pin { font: 600 14px Consolas, monospace }
+    .panel { fill: #fff; stroke: #c6d5e4 }
+    .module { fill: #edf4fa; stroke: #9eb4c9 }
+    .wire { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round }
+    .sda { stroke: #1d65b2 }
+    .scl { stroke: #087c68 }
+    .power { stroke: #b12d42 }
+    .ground { stroke: #34445a }
+    .button { stroke: #6a459a }
+    .battery { stroke: #aa5a14 }
+    .pad { stroke-width: 2; fill: #fff }
+  </style>
+
+  <rect width="1120" height="1044" fill="#eaf1f7"/>
+  <text x="36" y="52" class="title">RoomLevel</text>
+  <text x="37" y="79" class="note">Wiring for the classic Arduino Nano with ATmega328P</text>
+
+  <rect x="32" y="104" width="1056" height="314" rx="14" class="panel"/>
+  <text x="55" y="138" class="heading">I²C modules and power</text>
+  <rect x="56" y="156" width="178" height="118" rx="8" class="module"/>
+  <text x="70" y="177" class="label">Arduino Nano</text>
+  <text x="222" y="198" class="pin" text-anchor="end">A4 / SDA</text>
+  <text x="222" y="220" class="pin" text-anchor="end">A5 / SCL</text>
+  <text x="222" y="242" class="pin" text-anchor="end">5V</text>
+  <text x="222" y="264" class="pin" text-anchor="end">GND</text>
+
+  <path d="M234 193H870V283M330 193V283M600 193V283" class="wire sda"/>
+  <path d="M234 215H920V283M380 215V283M650 215V283" class="wire scl"/>
+  <path d="M234 237H970V283M430 237V283M700 237V283" class="wire power"/>
+  <path d="M234 259H1020V283M480 259V283M750 259V283" class="wire ground"/>
+  <g fill="#1d65b2"><circle cx="330" cy="193" r="4"/><circle cx="600" cy="193" r="4"/></g>
+  <g fill="#087c68"><circle cx="380" cy="215" r="4"/><circle cx="650" cy="215" r="4"/></g>
+  <g fill="#b12d42"><circle cx="430" cy="237" r="4"/><circle cx="700" cy="237" r="4"/></g>
+  <g fill="#34445a"><circle cx="480" cy="259" r="4"/><circle cx="750" cy="259" r="4"/></g>
+
+  <rect x="300" y="283" width="210" height="71" rx="8" class="module"/>
+  <rect x="570" y="283" width="210" height="71" rx="8" class="module"/>
+  <rect x="840" y="283" width="210" height="71" rx="8" class="module"/>
+  <g class="pin" text-anchor="middle">
+    <text x="330" y="303">SDA</text><text x="380" y="303">SCL</text>
+    <text x="430" y="303">VCC</text><text x="480" y="303">GND</text>
+    <text x="600" y="303">SDA</text><text x="650" y="303">SCL</text>
+    <text x="700" y="303">VIN</text><text x="750" y="303">GND</text>
+    <text x="870" y="303">SDA</text><text x="920" y="303">SCL</text>
+    <text x="970" y="303">VCC</text><text x="1020" y="303">GND</text>
+  </g>
+  <text x="405" y="334" class="label" text-anchor="middle">MPU6050 · 0x68</text>
+  <text x="675" y="334" class="label" text-anchor="middle">VL53L1X · 0x29</text>
+  <text x="945" y="334" class="label" text-anchor="middle">SH1106 · 0x3C default</text>
+  <text x="56" y="380" class="note">Use the direct connections above only for modules that accept 5 V power and 5 V I²C. Read the module pin labels.</text>
+  <text x="56" y="401" class="note">Connect MPU6050 AD0 to GND if the pin is available. Solid dots show connections. Crossings without dots are separate wires.</text>
+
+  <rect x="32" y="437" width="1056" height="243" rx="14" class="panel"/>
+  <text x="55" y="473" class="heading">Control pushbuttons</text>
+  <text x="55" y="499" class="note">Arduino Nano pins</text>
+  <text x="1038" y="499" class="note" text-anchor="end">Arduino Nano GND</text>
+  <path d="M96 530H471M96 576H471M96 622H471" class="wire button"/>
+  <path d="M509 530H1016M509 576H1016M509 622H1016M1016 511V622" class="wire ground"/>
+  <g fill="#34445a"><circle cx="1016" cy="530" r="4"/><circle cx="1016" cy="576" r="4"/><circle cx="1016" cy="622" r="4"/></g>
+  <path d="M471 530l34 -13M471 576l34 -13M471 622l34 -13" class="wire button"/>
+  <g class="pad button"><circle cx="471" cy="530" r="3"/><circle cx="471" cy="576" r="3"/><circle cx="471" cy="622" r="3"/></g>
+  <g class="pad ground"><circle cx="509" cy="530" r="3"/><circle cx="509" cy="576" r="3"/><circle cx="509" cy="622" r="3"/></g>
+  <text x="68" y="535" class="pin">D2</text><text x="520" y="522" class="label">MODE</text>
+  <text x="68" y="581" class="pin">D3</text><text x="520" y="568" class="label">SET</text>
+  <text x="68" y="627" class="pin">D4</text><text x="520" y="614" class="label">CLR</text>
+  <text x="56" y="654" class="note">Use normally open pushbuttons. The sketch enables the internal pull-up on each input.</text>
+
+  <rect x="32" y="699" width="1056" height="317" rx="14" class="panel"/>
+  <text x="55" y="735" class="heading">Optional portable power</text>
+  <text x="55" y="761" class="note">Example with a 1-cell charger and protection module that has separate B and OUT terminals</text>
+  <rect x="55" y="797" width="152" height="103" rx="8" class="module"/>
+  <rect x="269" y="797" width="203" height="138" rx="8" class="module"/>
+  <rect x="660" y="797" width="195" height="138" rx="8" class="module"/>
+  <rect x="910" y="797" width="153" height="138" rx="8" class="module"/>
+  <text x="68" y="822" class="label">1-cell LiPo</text>
+  <text x="282" y="822" class="label">Charger / protection</text>
+  <text x="674" y="822" class="label">5 V boost module</text>
+  <text x="923" y="822" class="label">Arduino Nano</text>
+
+  <path d="M207 850H269M472 850H544M581 850H660" class="wire battery"/>
+  <path d="M544 850l32 -13" class="wire battery"/>
+  <g class="pad battery"><circle cx="544" cy="850" r="3"/><circle cx="581" cy="850" r="3"/></g>
+  <text x="563" y="817" class="label" text-anchor="middle">POWER</text>
+  <path d="M207 879H269M472 909H660M855 909H910" class="wire ground"/>
+  <path d="M855 850H910" class="wire power"/>
+  <g class="pin">
+    <text x="194" y="855" text-anchor="end">+</text><text x="194" y="884" text-anchor="end">−</text>
+    <text x="282" y="855">B+</text><text x="282" y="884">B−</text>
+    <text x="458" y="855" text-anchor="end">OUT+</text><text x="458" y="914" text-anchor="end">OUT−</text>
+    <text x="674" y="855">IN+</text><text x="674" y="914">IN−</text>
+    <text x="841" y="855" text-anchor="end">OUT+</text><text x="841" y="914" text-anchor="end">OUT−</text>
+    <text x="923" y="855">5V</text><text x="923" y="914">GND</text>
+  </g>
+  <text x="282" y="914" class="note">Charge input</text>
+  <text x="55" y="914" class="note">Charger USB →</text>
+  <path d="M155 909H269" class="wire" stroke="#667b91" stroke-dasharray="6 5"/>
+  <text x="56" y="963" class="note">Set the boost output to 5.0 V before connecting the Nano. Check the power module data sheets for terminal names.</text>
+  <text x="56" y="987" class="note">Switch POWER off when charging the LiPo or when you connect the Nano to USB.</text>
+</svg>
